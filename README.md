@@ -350,7 +350,7 @@ cvt_points, cvt_triangles = cvt_smooth_gpu(
     length_x,                   # x maximum
     depth_z,                    # z minimum
     0.0,                        # z maximum
-    N=gpu_integration_resolution,
+    N=2.0*sampling_resolution,
     iterations=150,
     influence=1.0,
     hold_boundary=True,
