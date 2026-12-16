@@ -38,11 +38,11 @@ classifiers = [
 ]
 
 dependencies = [
-    "numpy==2.2.5",
-    "scipy==1.15.3",
-    "matplotlib==3.10.3",
-    "numba==0.61.2",
-    "segyio==1.9.13",
+    "numpy>=2.2.5",
+    "scipy>=1.15.3",
+    "matplotlib>=3.10.3",
+    "numba>=0.61.2",
+    "segyio>=1.9.13",
     "meshio>=5.3,<6"
 ]
 
